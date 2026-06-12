@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elektrivool vedelikes: elektrolüüs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-icon" aria-hidden="true">⚗️</span>
+      <div>
+        <p class="eyebrow">LoodusSimulaator AI</p>
+        <h1>Elektrivool vedelikes: elektrolüüs</h1>
+      </div>
+    </div>
+    <nav class="nav" aria-label="Lehe osade navigeerimine">
+      <a href="#avaleht">Avaleht</a>
+      <a href="#teooria">Teooria</a>
+      <a href="#simulatsioon">Simulatsioon</a>
+      <a href="#naited">Elulised näited</a>
+      <a href="#ylesanded">Ülesanded</a>
+      <a href="#tunnikontroll">Tunnikontroll</a>
+      <a href="#kokkuvote">Kokkuvõte</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="avaleht" class="hero section-card">
+      <div class="hero-text">
+        <p class="eyebrow">7.–9. klassile</p>
+        <h2>Uuri, kuidas vool paneb ioonid lahuses liikuma ja kui palju ainet elektroodile eraldub.</h2>
+        <p>
+          Selles simulatsioonis arvutad elektrolüüsil eralduva aine massi, vajaliku aja ja jadamisi ühendatud
+          elektrolüüsivannide tulemusi. Põhiseos on <strong>m = kq</strong> ning koos voolutugevusega
+          <strong>q = It</strong>.
+        </p>
+        <div class="cta-row">
+          <a class="button primary" href="#simulatsioon">Ava simulatsioon</a>
+          <a class="button secondary" href="#ylesanded">Harjuta ülesandeid</a>
+        </div>
+      </div>
+
+      <div class="quick-card" aria-label="Õpieesmärgid">
+        <h3>Õpieesmärgid</h3>
+        <ul class="check-list">
+          <li>selgitad, mis on elektrolüüt, ioon, katood ja anood;</li>
+          <li>kasutad seoseid <strong>m = kq</strong> ja <strong>q = It</strong>;</li>
+          <li>teisendad milligramme, gramme, sekundeid ja minuteid;</li>
+          <li>arvutad eraldunud massi, laengu ja elektrolüüsi aja;</li>
+          <li>mõistad, miks jadamisi vannides läbib kõiki vanne sama laeng.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="teooria" class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">Teooria</p>
+        <h2>Elektrivool vedelikes ja elektrolüüs</h2>
+      </div>
+
+      <div class="grid two">
+        <article class="info-card">
+          <h3>Põhimõisted</h3>
+          <dl class="terms">
+            <dt>Elektrolüüt</dt>
+            <dd>Aine või lahus, milles vabadeks laengukandjateks on ioonid.</dd>
+            <dt>Ioon</dt>
+            <dd>Laetud osake. Positiivne ioon liigub katoodi, negatiivne ioon anoodi poole.</dd>
+            <dt>Katood</dt>
+            <dd>Elektrood, mis on ühendatud vooluallika miinusklemmiga. Positiivsed ioonid saavad seal elektrone.</dd>
+            <dt>Anood</dt>
+            <dd>Elektrood, mis on ühendatud vooluallika plussklemmiga. Negatiivsed ioonid liiguvad selle poole.</dd>
+            <dt>Elektrolüüs</dt>
+            <dd>Alalisvoolu põhjustatud redoksreaktsioon, mille tulemusel võivad elektroodidel eralduda ained.</dd>
+          </dl>
+        </article>
+
+        <article class="info-card formula-card">
+          <h3>Põhiseosed</h3>
+          <div class="formula big">m = kq</div>
+          <div class="formula">q = It</div>
+          <div class="formula">m = kIt</div>
+          <div class="formula">t = m / (kI)</div>
+          <p>
+            Elektrolüüsil eralduva aine mass on võrdeline elektrolüüti läbinud laenguga.
+            Kui voolutugevus on ajas ühtlane, saab laengu arvutada valemiga <strong>q = It</strong>.
+          </p>
+          <p class="note">
+            Selles õppesimulatsioonis kasutame sageli ühikut <strong>mg/C</strong>, sest kooliülesannetes on
+            elektrokeemiline ekvivalent tihti antud milligrammides kuloni kohta.
+          </p>
+        </article>
+      </div>
+
+      <article class="info-card">
+        <h3>Suurused ja ühikud</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sümbol</th>
+                <th>Suurus</th>
+                <th>Põhiühik</th>
+                <th>Selles simulatsioonis</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>m</td>
+                <td>eraldunud aine mass</td>
+                <td>kg</td>
+                <td>mg või g</td>
+              </tr>
+              <tr>
+                <td>k</td>
+                <td>elektrokeemiline ekvivalent</td>
+                <td>kg/C</td>
+                <td>mg/C</td>
+              </tr>
+              <tr>
+                <td>q</td>
+                <td>elektrilaeng</td>
+                <td>C</td>
+                <td>C</td>
+              </tr>
+              <tr>
+                <td>I</td>
+                <td>voolutugevus</td>
+                <td>A</td>
+                <td>A = C/s</td>
+              </tr>
+              <tr>
+                <td>t</td>
+                <td>aeg</td>
+                <td>s</td>
+                <td>s või min</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <div class="grid two">
+        <article class="info-card">
+          <h3>Lihtne arvutusnäide</h3>
+          <p>
+            Kui nikli elektrokeemiline ekvivalent on <strong>0,30 mg/C</strong>, voolutugevus on
+            <strong>2,0 A</strong> ja elektrolüüs kestab <strong>5 min = 300 s</strong>, siis:
+          </p>
+          <ol class="steps">
+            <li>Laeng: <strong>q = It = 2,0 A · 300 s = 600 C</strong>.</li>
+            <li>Mass: <strong>m = kq = 0,30 mg/C · 600 C = 180 mg</strong>.</li>
+          </ol>
+        </article>
+
+        <article class="info-card warning">
+          <h3>Mudeli piirangud ja lihtsustused</h3>
+          <p>
+            Simulatsioon eeldab, et voolutugevus on püsiv, kogu laeng osaleb soovitud aine eraldumises
+            ja elektrokeemiline ekvivalent on ette antud katseline väärtus. Tegelikes katsetes võivad tulemust
+            mõjutada elektroodide materjal, lahuse kontsentratsioon, temperatuur, kõrvalreaktsioonid ning gaaside kadu.
+          </p>
+          <p>
+            Visualiseering on õppemudel: ioonide liikumine, mullid ja metallikihi kasv näitavad nähtuse suunda,
+            mitte mikroskoopiliste osakeste tegelikku mõõtkava.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="simulatsioon" class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">Interaktiivne simulatsioon</p>
+        <h2>Arvuta massi, aega ja jadamisi vannide tulemust</h2>
+      </div>
+
+      <div class="sim-layout">
+        <div class="sim-visual-card">
+          <div class="battery" aria-hidden="true">
+            <span>+</span>
+            <div class="battery-body"></div>
+            <span>−</span>
+          </div>
+
+          <svg id="electrolysisSvg" class="electrolysis-svg" viewBox="0 0 700 360" role="img" aria-label="Elektrolüüsivanni lihtsustatud joonis">
+            <defs>
+              <linearGradient id="liquidGradient" x1="0" x2="0" y1="0" y2="1">
+                <stop offset="0%" stop-color="#b7f1ff" stop-opacity="0.95"/>
+                <stop offset="100%" stop-color="#75d0e8" stop-opacity="0.98"/>
+              </linearGradient>
+              <linearGradient id="metalGradient" x1="0" x2="1" y1="0" y2="0">
+                <stop offset="0%" stop-color="#d8dde8"/>
+                <stop offset="100%" stop-color="#8e9bb2"/>
+              </linearGradient>
+            </defs>
+
+            <path class="wire" d="M210 35 L210 85 M490 35 L490 85 M210 35 L315 35 M385 35 L490 35" />
+            <g class="source-symbol">
+              <line x1="315" y1="20" x2="315" y2="50"></line>
+              <line x1="345" y1="10" x2="345" y2="60"></line>
+              <line x1="385" y1="20" x2="385" y2="50"></line>
+              <text x="303" y="75">+</text>
+              <text x="475" y="75">−</text>
+            </g>
+
+            <rect x="115" y="95" width="470" height="230" rx="22" class="tank" />
+            <rect x="135" y="125" width="430" height="180" rx="12" fill="url(#liquidGradient)" class="liquid" />
+
+            <rect x="195" y="80" width="34" height="225" rx="10" class="anode"/>
+            <rect x="470" y="80" width="34" height="225" rx="10" class="cathode"/>
+            <rect id="depositBar" x="470" y="120" width="34" height="0" rx="10" class="deposit"/>
+            <text x="170" y="72" class="label">Anood +</text>
+            <text x="454" y="72" class="label">Katood −</text>
+            <text x="215" y="338" class="small-label">Elektrolüüt: ioonid kannavad laengut</text>
+
+            <g id="ionLayer"></g>
+            <g id="bubbleLayer"></g>
+            <g id="flowArrows"></g>
+          </svg>
+
+          <div class="result-grid">
+            <div class="result-tile">
+              <span>Laeng q</span>
+              <strong id="chargeOut">0 C</strong>
+            </div>
+            <div class="result-tile">
+              <span>Eralduv mass m</span>
+              <strong id="massOut">0 mg</strong>
+            </div>
+            <div class="result-tile">
+              <span>Vajalik aeg t</span>
+              <strong id="timeOut">0 s</strong>
+            </div>
+          </div>
+          <p id="simExplanation" class="feedback neutral"></p>
+        </div>
+
+        <div class="controls-card">
+          <fieldset>
+            <legend>Arvutusrežiim</legend>
+            <label class="radio-row">
+              <input type="radio" name="mode" value="mass" checked />
+              <span>Arvuta eraldunud mass: m = kIt</span>
+            </label>
+            <label class="radio-row">
+              <input type="radio" name="mode" value="time" />
+              <span>Arvuta vajalik aeg: t = m / (kI)</span>
+            </label>
+          </fieldset>
+
+          <label for="substance">Aine elektroodil</label>
+          <select id="substance" aria-label="Vali aine">
+            <option value="Ni">Nikkel, Ni — k = 0,30 mg/C</option>
+            <option value="Zn">Tsink, Zn — k = 0,34 mg/C</option>
+            <option value="Cu">Vask, Cu — k = 0,33 mg/C</option>
+            <option value="Ag">Hõbe, Ag — k = 1,118 mg/C</option>
+            <option value="H2">Vesinik, H₂ — k ≈ 0,0104 mg/C</option>
+            <option value="custom">Oma k väärtus</option>
+          </select>
+
+          <div class="control">
+            <div class="control-head">
+              <label for="current">Voolutugevus I</label>
+              <output id="currentValue">2,0 A</output>
+            </div>
+            <input id="current" type="range" min="0.1" max="10" step="0.1" value="2" aria-label="Voolutugevus amprites" />
+          </div>
+
+          <div class="control" id="timeControl">
+            <div class="control-head">
+              <label for="duration">Aeg t</label>
+              <output id="durationValue">5,0 min</output>
+            </div>
+            <input id="duration" type="range" min="0.5" max="60" step="0.5" value="5" aria-label="Aeg minutites" />
+          </div>
+
+          <div class="control hidden" id="targetMassControl">
+            <div class="control-head">
+              <label for="targetMass">Soovitud mass m</label>
+              <output id="targetMassValue">300 mg</output>
+            </div>
+            <input id="targetMass" type="range" min="10" max="3000" step="10" value="300" aria-label="Soovitud mass milligrammides" />
+          </div>
+
+          <div class="control hidden" id="customKControl">
+            <div class="control-head">
+              <label for="customK">Elektrokeemiline ekvivalent k</label>
+              <output id="customKValue">0,50 mg/C</output>
+            </div>
+            <input id="customK" type="range" min="0.005" max="2" step="0.005" value="0.5" aria-label="Elektrokeemiline ekvivalent milligrammi kuloni kohta" />
+          </div>
+
+          <div class="formula-live" aria-live="polite">
+            <span>Kasutatav valem</span>
+            <strong id="liveFormula">m = kIt</strong>
+          </div>
+
+          <button id="resetBtn" class="button secondary full" type="button" aria-label="Lähtesta simulatsioon">Lähtesta</button>
+        </div>
+      </div>
+
+      <div class="grid two margin-top">
+        <article class="info-card">
+          <h3>Jadamisi ühendatud elektrolüüsivannid</h3>
+          <p>
+            Kui vannid on vooluallikaga jadamisi, läbib sama aja jooksul kõiki vanne sama vool ja sama laeng.
+            Seega on masside suhe määratud elektrokeemiliste ekvivalentide suhtega.
+          </p>
+          <div class="mini-form">
+            <label for="seriesNi">Niklit eraldus m<sub>Ni</sub> (mg)</label>
+            <input id="seriesNi" type="number" min="0" step="1" value="300" aria-label="Nikli mass milligrammides" />
+
+            <label for="seriesKNi">k<sub>Ni</sub> (mg/C)</label>
+            <input id="seriesKNi" type="number" min="0.001" step="0.001" value="0.30" aria-label="Nikli elektrokeemiline ekvivalent" />
+
+            <label for="seriesKZn">k<sub>Zn</sub> (mg/C)</label>
+            <input id="seriesKZn" type="number" min="0.001" step="0.001" value="0.34" aria-label="Tsingi elektrokeemiline ekvivalent" />
+          </div>
+          <div id="seriesAnswer" class="feedback neutral"></div>
+        </article>
+
+        <article class="info-card">
+          <h3>Soolhappe elektrolüüs: H₂ ja Cl₂</h3>
+          <p>
+            Lihtsustatud reaktsioon: <strong>2HCl → H₂ + Cl₂</strong>. Ühe mooli vesiniku
+            <strong>H₂</strong> mass on 2 g ja ühe mooli kloori <strong>Cl₂</strong> mass on 71 g.
+          </p>
+          <div class="mini-form">
+            <label for="h2Mass">Katoodil eraldunud vesinik H₂ (g)</label>
+            <input id="h2Mass" type="number" min="0" step="0.1" value="1" aria-label="Vesiniku mass grammides" />
+          </div>
+          <div id="hclAnswer" class="feedback neutral"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="naited" class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">Elulised näited</p>
+        <h2>Miks elektrolüüs päriselus oluline on?</h2>
+      </div>
+      <div id="examplesGrid" class="grid cards"></div>
+    </section>
+
+    <section id="ylesanded" class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">Harjutamine</p>
+        <h2>Ülesanded automaatse kontrolliga</h2>
+        <p>Vasta vähemalt kümnele eri tüüpi küsimusele. Arvutusülesannetes jälgi ühikuid.</p>
+      </div>
+      <div id="tasksContainer" class="question-list"></div>
+      <div class="actions">
+        <button id="checkTasksBtn" class="button primary" type="button">Kontrolli ülesandeid</button>
+        <button id="resetTasksBtn" class="button secondary" type="button">Tühjenda vastused</button>
+      </div>
+      <div id="tasksSummary" class="summary-box" aria-live="polite"></div>
+    </section>
+
+    <section id="tunnikontroll" class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">Tunnikontroll</p>
+        <h2>Tunnikontroll: elektrivool vedelikes</h2>
+        <p>
+          Tunnikontrollis on valikvastuseid, lühivastuseid, arvutusülesandeid ja mõiste seletamise küsimusi.
+          Iga küsimuse eest saab 1 punkti.
+        </p>
+      </div>
+      <div id="quizContainer" class="question-list"></div>
+      <div class="actions">
+        <button id="checkQuizBtn" class="button primary" type="button">Kontrolli tunnikontrolli</button>
+        <button id="resetQuizBtn" class="button secondary" type="button">Alusta uuesti</button>
+      </div>
+      <div id="quizSummary" class="summary-box" aria-live="polite"></div>
+    </section>
+
+    <section id="kokkuvote" class="section-card">
+      <div class="section-heading">
+        <p class="eyebrow">Kokkuvõte</p>
+        <h2>Peamine järeldus</h2>
+      </div>
+      <div class="grid two">
+        <article class="info-card">
+          <h3>Mida meeles pidada?</h3>
+          <ul class="check-list">
+            <li>Elektrolüüt juhib voolu ioonide suunatud liikumise tõttu.</li>
+            <li>Elektrolüüs toimub alalisvoolu toimel ja põhjustab redoksreaktsioone.</li>
+            <li>Elektroodil eralduv mass on võrdeline lahust läbinud laenguga: <strong>m = kq</strong>.</li>
+            <li>Kui voolutugevus on püsiv, siis <strong>q = It</strong> ja <strong>m = kIt</strong>.</li>
+            <li>Jadamisi ühendatud vannides on sama laeng, kuid massid sõltuvad ainete k väärtustest.</li>
+          </ul>
+        </article>
+        <article class="info-card">
+          <h3>Oskused pärast simulatsiooni</h3>
+          <p>
+            Õpilane oskab leida eraldunud massi, aega, laengut ja võrrelda kahte elektrolüüsivanni.
+            Samuti oskab ta eristada elektrolüüdi mõistet, ioonide rolli ja simulatsiooni lihtsustusi.
+          </p>
+          <p class="note">
+            Kontrolli alati ühikuid: kui k on mg/C, saad massi milligrammides; kui aeg on minutites, teisenda see sekunditeks.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Õppesimulatsioon töötab ilma interneti ja väliste teekideta.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
